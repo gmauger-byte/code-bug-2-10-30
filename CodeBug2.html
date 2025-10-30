@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Bug Demo</title>
+</head>
+<body>
+    <h1>Click the button to see a message</h1>
+    <button onclick="showMessage()">Click me</button>
+
+    <script>
+        function showMessage() {
+            let message = "Hello, user!";
+            alert(message);
+
+        }
+
+        window.onload = function() {
+            document.getElementById("nonexistent").innerText = "Ready!";
+        }
+
+        let count = 5;
+        count = count + 1;
+    </script>
+</body>
+</html>
